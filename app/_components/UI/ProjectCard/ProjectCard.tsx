@@ -46,7 +46,13 @@ const ProjectCard = ({
   return (
     <div
       id="card"
-      className={styles.case + " " + "group relative transition-opacity ease duration-500 flex h-160 w-97.5 flex-col gap-2 rounded-xl border-2 border-(--color-border-muted) bg-(--transparency-background) p-3 hover:border-white md:w-112.5 md:gap-5" + " " + className}
+      className={
+        styles.case +
+        " " +
+        "group ease relative flex h-160 w-97.5 flex-col gap-2 rounded-xl border-2 border-(--color-border-muted) bg-(--transparency-background) p-3 transition-opacity duration-500 hover:border-white md:w-112.5 md:gap-5" +
+        " " +
+        className
+      }
     >
       <Link className="h-55 w-full" href={websiteLink}>
         <Image
@@ -58,25 +64,25 @@ const ProjectCard = ({
         />
       </Link>
 
-      <div className="grid grid-cols-3 w-full gap-3 text-nowrap">
+      <div className="grid w-full grid-cols-3 gap-3 text-nowrap">
         {isWorkingOn ? (
-          <div className="flex flex-nowrap col-span-1 justify-center h-max w-full items-center gap-2 rounded-md border-2 border-(--success) bg-(--color-background) p-2 uppercase select-none">
+          <div className="col-span-1 flex h-max w-full flex-nowrap items-center justify-center gap-2 rounded-md border-2 border-(--warning) bg-(--color-background) p-2 uppercase select-none">
             En cours
-            <div className="h-max w-max rounded-md bg-(--success) p-1" />
+            <div className="h-max w-max rounded-md bg-(--warning) p-1" />
           </div>
         ) : null}
 
         {isFinished ? (
-          <div className="flex flex-nowrap col-span-1 justify-center h-max w-full items-center gap-2 rounded-md border-2 border-(--color-border-muted) bg-(--color-background) p-2 uppercase select-none">
+          <div className="col-span-1 flex h-max w-full flex-nowrap items-center justify-center gap-2 rounded-md border-2 border-(--success) bg-(--color-background) p-2 uppercase select-none">
             Terminer
-            <div className="h-max w-max rounded-md bg-(--color-muted) p-1" />
+            <div className="h-max w-max rounded-md bg-(--success) p-1" />
           </div>
         ) : null}
 
         {asWebsite ? (
           <Link
             href={websiteLink}
-            className="flex flex-nowrap h-max col-span-1 justify-center w-full items-center gap-2 rounded-md border-2 bg-(--color-background) p-2 uppercase"
+            className="col-span-1 flex h-max w-full flex-nowrap items-center justify-center gap-2 rounded-md border-2 bg-(--color-background) p-2 uppercase"
           >
             Site web
             <Icon icon="fa7-solid:external-link" />
@@ -85,7 +91,7 @@ const ProjectCard = ({
         {asGithub ? (
           <Link
             href={githubLink}
-            className="flex flex-nowrap h-max col-span-1 justify-center w-full items-center gap-2 rounded-md border-2 border-(--color-muted) bg-(--color-background) p-2 uppercase"
+            className="col-span-1 flex h-max w-full flex-nowrap items-center justify-center gap-2 rounded-md border-2 border-(--color-muted) bg-(--color-background) p-2 uppercase"
           >
             Github
             <Icon icon="mdi:github" />
@@ -106,7 +112,10 @@ const ProjectCard = ({
           />
           {dateEnd}
         </p>
-        <p>{projectDescription.length > 200 ? `${projectDescription.substring(0, 200)}...` : projectDescription}
+        <p>
+          {projectDescription.length > 200
+            ? `${projectDescription.substring(0, 200)}...`
+            : projectDescription}
         </p>
       </div>
       <div className="mt-auto flex flex-row flex-wrap gap-1">
