@@ -13,7 +13,7 @@ const Footer = () => {
       className="flex w-full flex-col px-5 py-20 pt-50 md:px-0"
     >
       <section className="flex w-full flex-wrap gap-2 text-center md:justify-center lg:gap-x-4 lg:gap-y-5">
-        <FooterBox title="Liens utile" titleIcon="mdi:link">
+        <FooterBox title="Lien utile" titleIcon="mdi:link">
           <Secondary href="/pdf/CV-Léo_Thomelin--Tual.pdf">
             <Icon fontSize={24} icon="material-symbols:download-rounded" />
             Télécharger CV
@@ -46,9 +46,13 @@ const Footer = () => {
 
         <article className="flex flex-col border-t-2 p-3">
           <p>Crée par / Léo Thomelin-Tual</p>
-          <p>Icon utilisé : Devicon, Material Design Icon, Material Symbols, Remix Icon</p>
           <p>
-            Site crée avec NextJS et TailwindCSS, designer avec Figma et hébergé avec vercel.
+            Icons utilisés : Devicon, Material Design Icon, Material Symbols,
+            Remix Icon
+          </p>
+          <p>
+            Site crée avec NextJS et TailwindCSS, designé avec Figma et hébergé
+            avec vercel.
           </p>
         </article>
       </section>

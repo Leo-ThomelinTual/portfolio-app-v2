@@ -11,7 +11,7 @@ export const ProjectData = [
     websiteLink: "",
     githubLink: "https://github.com/Leo-ThomelinTual/portfolio-app",
     Description:
-      "La première version de mon portfolio que j'ai fait en parallèle de m'a formation en développement web.",
+      "La première version de mon portfolio que j'ai fait en parallèle de ma formation en développement web.",
     dateStart: "2024",
     dateEnd: "2025",
     tags: ["TailwindCSS", "NuxtJS", "Personnel", "Vercel"],
@@ -45,7 +45,7 @@ export const ProjectData = [
     githubLink: "https://github.com/Leo-ThomelinTual/showcase-boutique",
     websiteLink: "https://showcase-boutique.vercel.app/homepage",
     Description:
-      "Un site showcase d'une boutique de vêtement et de chaussure pour homme, femme, ado et enfant.",
+      "Un site showcase d'une boutique de vêtements et de chaussures pour homme, femme, ado et enfant.",
     dateStart: "20/03/2026",
     dateEnd: "**/**/20**",
     tags: ["CSS", "NextJS", "Typescript", "Showcase", "Vercel"],
